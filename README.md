@@ -1,11 +1,11 @@
 
- FlashLend
+ SplitPay
 
 A decentralized microloan protocol built on Stacks blockchain that enables instant STX loans backed by collateral.
 
  Overview
 
-FlashLend allows users to:
+SplitPay allows users to:
  Borrow: Get instant STX loans by providing 150% collateral
  Lend: Deposit STX to the liquidity pool and earn interest
  Liquidate: Claim collateral from expired loans
@@ -63,7 +63,7 @@ FlashLend allows users to:
  Installation
 bash
 git clone 
-cd flashlend
+cd SplitPay
 clarinet check
 clarinet test
 
